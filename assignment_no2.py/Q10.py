@@ -1,0 +1,12 @@
+num = int(input('enter 3 digit number:'))
+temp = num
+d1 = temp % 10
+temp = temp // 10
+d2 = temp % 10
+temp = temp // 10
+d3 = temp % 10
+temp //= 10
+
+rev = d1 * 100 + d2 * 10 + d3
+
+print("reversed number =",rev )   
